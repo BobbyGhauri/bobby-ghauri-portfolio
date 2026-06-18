@@ -2,7 +2,7 @@
 
 📊 **Data Analyst | Product Analytics | SQL | Python | Tableau**
 
-I’m a results-driven Data Analyst with **7+ years of IT experience**, including **3+ years in product analytics**, specializing in transforming complex datasets into actionable insights that drive business growth, product decisions, and operational efficiency.
+I’m a results-driven Data Analyst with **7+ years of Total experience**, including **3+ years in product analytics**, specializing in transforming complex datasets into actionable insights that drive business growth, product decisions, and operational efficiency.
 
 ---
 
